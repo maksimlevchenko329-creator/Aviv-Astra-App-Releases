@@ -1,7 +1,7 @@
 {
-  "versionName": "2.12.49",
-  "versionCode": 21249,
-  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.12.49/Aviv-Astra-v2.12.49.apk",
-  "sha256": "1d3058862e973e44f501d43ad18422f50e4d86dd6e30d2815ae4321b5df630f9",
-  "releaseNotes": "Журнал включает сообщения владельца; документация и версия синхронизированы"
+  "versionName": "2.13.49",
+  "versionCode": 21349,
+  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.13.49/Aviv-Astra-v2.13.49.apk",
+  "sha256": "25cd6c9c6c7415e13badd8601be102fa959459166b98b0d80af35b82ed5109f9",
+  "releaseNotes": "Предпросмотр видео, GIF, аудио и голосовых сообщений; загрузка и открытие документов"
 }
