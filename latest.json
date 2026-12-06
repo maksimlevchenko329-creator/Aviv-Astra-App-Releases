@@ -1,7 +1,7 @@
 {
-  "versionName": "2.12.46",
-  "versionCode": 21246,
-  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.12.46/Aviv-Astra-v2.12.46.apk",
-  "sha256": "5683d8bf5545ee00e4965be1dfb1e039cb16aa2adcdf2ca2c68aadbb330a9ad1",
-  "releaseNotes": "Добавлены индикаторы загрузки фотографий и стикеров; обработка ошибок загрузки медиа."
+  "versionName": "2.12.49",
+  "versionCode": 21249,
+  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.12.49/Aviv-Astra-v2.12.49.apk",
+  "sha256": "d8ad1e338695e177ee05ff41db8f0ed6ee08b2eb51eca282e55416b6460fe37c",
+  "releaseNotes": "Журнал включает сообщения владельца; документация и версия синхронизированы"
 }
