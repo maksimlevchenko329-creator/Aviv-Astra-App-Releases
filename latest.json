@@ -1,7 +1,7 @@
 {
-  "versionName": "2.11.37",
-  "versionCode": 21137,
-  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.11.37/Aviv-Astra-v2.11.37.apk",
-  "sha256": "b4a15de63de01eb29f1f7ae9c42d9a3bed7eef5d7239d4326b6d70caba6316d3",
-  "releaseNotes": "Новые функции бота"
+  "versionName": "2.12.40",
+  "versionCode": 21240,
+  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.12.40/Aviv-Astra-v2.12.40.apk",
+  "sha256": "975f5178051b5aa1e2728a206aa65baec0b3bce9f26a984b39fae055b3d8ec14",
+  "releaseNotes": "Архив переписок, журнал событий и подробные уведомления"
 }
