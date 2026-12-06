@@ -2,6 +2,6 @@
   "versionName": "2.15.50",
   "versionCode": 21550,
   "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.15.50/Aviv-Astra-v2.15.50.apk",
-  "sha256": "558b976a3bf7c8b9d73024060bc56d99fd18d6ab3d0e9aa480dec53cbe0374b0",
+  "sha256": "3a817b3281a14676dd3f67cc52d10f32a7371da5387307fcfd26f9a526cb61a2",
   "releaseNotes": "Исправлено ложное отображение фотографии и ошибки загрузки медиа в сообщениях без вложений."
 }
