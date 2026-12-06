@@ -1,7 +1,7 @@
 {
-  "versionName": "2.8.34",
-  "versionCode": 20834,
-  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.8.34/Aviv-Astra-v2.8.34.apk",
-  "sha256": "d7df2b996e8fe4006fc17a57676b00540088d09940bf86b3a4f8fc789ebc3732",
+  "versionName": "2.8.35",
+  "versionCode": 20835,
+  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.8.35/Aviv-Astra-v2.8.35.apk",
+  "sha256": "d232fa1c5deeefdebbd3cb1a444c5ca7a17f8ce0c9b9df58e896ed09b87f284c",
   "releaseNotes": "Добавлена встроенная проверка обновлений, загрузка с индикатором прогресса и проверка SHA-256 перед установкой."
 }
