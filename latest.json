@@ -1,7 +1,7 @@
 {
-  "versionName": "2.15.49",
-  "versionCode": 21549,
-  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.15.49/Aviv-Astra-v2.15.49.apk",
-  "sha256": "2ad4d97bf2b33d220a8ca6113dfa52b8ad3696e01fc98ff985bb993afd259fc6",
-  "releaseNotes": "Smart Media Archive: локальный архив Android, проверенная синхронизация и удаление облачной копии через 7 дней"
+  "versionName": "2.15.50",
+  "versionCode": 21550,
+  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.15.50/Aviv-Astra-v2.15.50.apk",
+  "sha256": "ddace203de957501e65332de02a9d7b139ef1ce8e88569c6f1e51cd6a314dd2b",
+  "releaseNotes": "Исправлено ложное отображение фотографии и ошибки загрузки медиа в сообщениях без вложений."
 }
