@@ -2,6 +2,6 @@
   "versionName": "2.17.57",
   "versionCode": 21757,
   "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.17.57/Aviv-Astra-v2.17.57.apk",
-  "sha256": "9227d15dc48cb730cbd0591ded6d78e24fcc49645280fdacdefe3afc28238ccb",
-  "releaseNotes": "В журнале изменений теперь показываются исходный и актуальный тексты сообщения. Исправлено отображение сообщений без медиа."
+  "sha256": "59644310b63af246ba54ab346f1ca55cf2ae805886782565d2d9df869d2ffabb",
+  "releaseNotes": "Исправлено отображение фиктивных медиа в журнале; время во всех основных разделах приведено к Омску (UTC+6, МСК+3)."
 }
