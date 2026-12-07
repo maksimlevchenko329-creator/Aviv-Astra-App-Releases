@@ -2,6 +2,6 @@
   "versionName": "2.17.55",
   "versionCode": 21755,
   "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.17.55/Aviv-Astra-v2.17.55.apk",
-  "sha256": "0c4fcf682b543d6d5374683b2f31edf3159b14945a1fbe457a5f2d13ca4fedc8",
+  "sha256": "acd51108327850d7ab6bebc05630fc26b55e09231882b6131f1f334c516df660",
   "releaseNotes": "Исправлено отображение фиктивных медиа в журнале; время во всех основных разделах приведено к Омску (UTC+6, МСК+3)."
 }
