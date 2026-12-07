@@ -1,7 +1,7 @@
 {
-  "versionName": "2.16.52",
-  "versionCode": 21652,
-  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.16.52/Aviv-Astra-v2.16.52.apk",
-  "sha256": "dad85aa176e06a658d395d8c33692de2bbd9dc4df58856b487055b108d4d4829",
-  "releaseNotes": "Обновлён зимний интерфейс, добавлена заставка с автоматической проверкой обновлений и стилизованное окно установки. Переработаны список переписок и пузыри сообщений в стиле Telegram с сохранением цветовой семантики."
+  "versionName": "2.16.53",
+  "versionCode": 21653,
+  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.16.53/Aviv-Astra-v2.16.53.apk",
+  "sha256": "1cef0a30ff991e83758339f399b999d06cbe39ed3709fc535d063119ba148fee",
+  "releaseNotes": "Усилена загрузка обновлений: временный файл .part, загрузка без сжатия, переработан расчёт SHA-256. При несовпадении контрольной суммы теперь отображаются диагностические данные."
 }
