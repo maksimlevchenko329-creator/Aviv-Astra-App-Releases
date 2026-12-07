@@ -1,7 +1,7 @@
 {
-  "versionName": "2.17.58",
-  "versionCode": 21758,
-  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.17.58/Aviv-Astra-v2.17.58.apk",
-  "sha256": "1b7243d2460ce9dfd37f1d40735a8d4058a6f6c30085dcbc48a790a73d36df0c",
-  "releaseNotes": "Проверка обновлений теперь сверяет SHA-256 манифеста и GitHub Release; перед установкой проверяются версия, пакет и контрольная сумма APK."
+  "versionName": "2.18.58",
+  "versionCode": 21858,
+  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.18.58/Aviv-Astra-v2.18.58.apk",
+  "sha256": "22935037084b7c562c48a6f5b3c596f5392b9824709b8976b01b572fd224bd74",
+  "releaseNotes": "Добавлен локальный офлайн-кэш переписок, полная постраничная загрузка истории, кнопка обновления в каждом чате и автоматическая прокрутка к последним сообщениям."
 }
