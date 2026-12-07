@@ -2,6 +2,6 @@
   "versionName": "2.16.51",
   "versionCode": 21651,
   "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.16.51/Aviv-Astra-v2.16.51.apk",
-  "sha256": "f0e6dfc0ec364a5f17f428fd7cb969ecc378b03a8da62e9790da889bb90cbc19",
+  "sha256": "2c115e46e7c78bb01f2cd62a1c45b8f6a1f1944abda086d136ff89690ad46fe7",
   "releaseNotes": "Обновлён зимний интерфейс, добавлена заставка с автоматической проверкой обновлений и стилизованное окно установки. Переработаны список переписок и пузыри сообщений в стиле Telegram с сохранением цветовой семантики."
 }
