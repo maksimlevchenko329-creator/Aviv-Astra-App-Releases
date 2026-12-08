@@ -1,7 +1,7 @@
 {
-  "versionName": "2.18.58",
-  "versionCode": 21858,
-  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.18.58/Aviv-Astra-v2.18.58.apk",
-  "sha256": "22935037084b7c562c48a6f5b3c596f5392b9824709b8976b01b572fd224bd74",
-  "releaseNotes": "Добавлен локальный офлайн-кэш переписок, полная постраничная загрузка истории, кнопка обновления в каждом чате и автоматическая прокрутка к последним сообщениям."
+  "versionName": "2.18.60",
+  "versionCode": 21860,
+  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.18.60/Aviv-Astra-v2.18.60.apk",
+  "sha256": "9ad65b404327a18303cf8739a0026e1f539b42ae668bc5df08e88296439b9de9",
+  "releaseNotes": "Добавлен офлайн-кэш переписок, постраничная загрузка истории, закреплённая панель управления чатом и индикатор загрузки медиа до готовности плеера."
 }
