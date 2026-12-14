@@ -1,7 +1,7 @@
 {
-  "versionName": "2.18.61",
-  "versionCode": 21861,
-  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.18.61/Aviv-Astra-v2.18.61.apk",
-  "sha256": "1c5aac14e5d9e92242d672045c78fe8d53cf9f6f5457e1add1cca9326e517579",
+  "versionName": "2.19.61",
+  "versionCode": 21961,
+  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.19.61/Aviv-Astra-v2.19.61.apk",
+  "sha256": "eae2577b9a454793c71bc0ca43653c34526896b7a7168aa97a1c8946375db52d",
   "releaseNotes": "Исправлено извлечение видео из Telegram Update, убраны значения null в сообщениях; улучшена обработка медиа."
 }
