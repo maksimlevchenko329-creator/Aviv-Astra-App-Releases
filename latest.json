@@ -1,7 +1,7 @@
 {
-  "versionName": "2.19.61",
-  "versionCode": 21961,
-  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.19.61/Aviv-Astra-v2.19.61.apk",
-  "sha256": "c76b7fd47601d3c086cf43f7e2b1972e3a3a566d14b70e47f4a67b34f5abfde7",
-  "releaseNotes": "Добавлен экспорт истории переписки: выбор количества последних сообщений или всей доступной истории; форматы HTML, TXT, JSON и PDF; отображение прогресса и сохранение через системный диалог Android. В ZIP-архив включаются данные переписки и доступные локально медиафайлы. Улучшена выгрузка истории с учётом сохранённых версий сообщений, статуса удаления и метаданных медиа. Исправлено извлечение видео из Telegram Update, убраны значения null в сообщениях; улучшена обработка медиа."
+  "versionName": "2.19.62",
+  "versionCode": 21962,
+  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.19.62/Aviv-Astra-v2.19.62.apk",
+  "sha256": "e675b12b3c6825b9c8f136e9bda859f28dff7ef48d2f2c7bea77e46a7c942d5f",
+  "releaseNotes": "Исправлено извлечение видео из Telegram Update, убраны значения null в сообщениях; улучшена обработка медиа."
 }
