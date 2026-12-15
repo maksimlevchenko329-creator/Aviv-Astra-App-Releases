@@ -1,7 +1,7 @@
 {
-  "versionName": "2.19.68",
-  "versionCode": 21968,
-  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.19.68/Aviv-Astra-v2.19.68.apk",
-  "sha256": "e2dff5b84fb834686b98362a6138783c2ffca7a68591701ee2d144bca03e0005",
-  "releaseNotes": "Исправлена первопричина наложения элементов: содержимое экранов главной, журнала и настроек размещено в вертикальных Compose-контейнерах."
+  "versionName": "2.19.69",
+  "versionCode": 21969,
+  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.19.69/Aviv-Astra-v2.19.69.apk",
+  "sha256": "e8e672085ae595416db3dffe70ecd3a448a9c3cef2be9b92f45f95236d1ad745",
+  "releaseNotes": "Синхронизирована версия Android-клиента с ботом 2.19.69. Бот теперь отправляет только проверенный Quick Tunnel URL после успешной DNS- и HTTPS-проверки /v1/health."
 }
