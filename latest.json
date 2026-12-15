@@ -1,7 +1,7 @@
 {
-  "versionName": "2.19.67",
-  "versionCode": 21967,
-  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.19.67/Aviv-Astra-v2.19.67.apk",
-  "sha256": "9c998d6ae78f2f64b406948de6bf069c38e46beb1a6eeee622c2037d068a4ee1",
-  "releaseNotes": "Исправлена компоновка экранов и переполнение фильтров на узких дисплеях; прокрутка больше не конфликтует с размерами разделов."
+  "versionName": "2.19.68",
+  "versionCode": 21968,
+  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.19.68/Aviv-Astra-v2.19.68.apk",
+  "sha256": "e2dff5b84fb834686b98362a6138783c2ffca7a68591701ee2d144bca03e0005",
+  "releaseNotes": "Исправлена первопричина наложения элементов: содержимое экранов главной, журнала и настроек размещено в вертикальных Compose-контейнерах."
 }
