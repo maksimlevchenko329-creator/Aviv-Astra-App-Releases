@@ -1,7 +1,7 @@
 {
-  "versionName": "2.19.73",
-  "versionCode": 21973,
-  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.19.73/Aviv-Astra-v2.19.73.apk",
-  "sha256": "65faea85f22e1fc1021f96b30d3ce5af4999a1de11c4575fdfe29ebadf4e2b38",
-  "releaseNotes": "Добавлены полноэкранный просмотр фото и видео, сохранение медиа на устройство и обновлённый аудиоплеер. Исправлен экспорт HTML, TXT, JSON, PDF и ZIP."
+  "versionName": "2.19.74",
+  "versionCode": 21974,
+  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.19.74/Aviv-Astra-v2.19.74.apk",
+  "sha256": "c5405e1f65e2150d9e478d319958541e90e284329f754ec8f3192ddd3bdcb824",
+  "releaseNotes": "Исправлено окно обновления: длинные примечания прокручиваются отдельно, а кнопки скачивания и установки остаются закреплёнными внизу и доступны на небольших экранах."
 }
