@@ -2,6 +2,6 @@
   "versionName": "2.19.73",
   "versionCode": 21973,
   "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.19.73/Aviv-Astra-v2.19.73.apk",
-  "sha256": "0e97b9f7417ca4cdbe6d9424f9daf1c10c3d97757e20767981f768a5d97f08ab",
+  "sha256": "65faea85f22e1fc1021f96b30d3ce5af4999a1de11c4575fdfe29ebadf4e2b38",
   "releaseNotes": "Добавлены полноэкранный просмотр фото и видео, сохранение медиа на устройство и обновлённый аудиоплеер. Исправлен экспорт HTML, TXT, JSON, PDF и ZIP."
 }
