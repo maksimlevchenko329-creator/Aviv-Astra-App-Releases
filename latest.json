@@ -1,7 +1,7 @@
 {
-  "versionName": "2.19.72",
-  "versionCode": 21972,
-  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.19.72/Aviv-Astra-v2.19.72.apk",
-  "sha256": "2a4a4cc67557d0331aeed982a5d30833f8fc2ce0de2161492d72a55d6f42bd80",
-  "releaseNotes": "Синхронизирована версия Android-клиента с ботом 2.19.72. Бот теперь отправляет только проверенный Quick Tunnel URL после успешной DNS- и HTTPS-проверки /v1/health."
+  "versionName": "2.19.73",
+  "versionCode": 21973,
+  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v2.19.73/Aviv-Astra-v2.19.73.apk",
+  "sha256": "0b9b5d84fb5b18801e94452c882d334875e7affd701881c49de21e0d947066d5",
+  "releaseNotes": "Добавлены полноэкранный просмотр фото и видео, сохранение медиа на устройство и обновлённый аудиоплеер. Исправлен экспорт HTML, TXT, JSON, PDF и ZIP."
 }
