@@ -2,6 +2,6 @@
   "versionName": "3.19.104",
   "versionCode": 319104,
   "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v3.19.104/Aviv-Astra-v3.19.104.apk",
-  "sha256": "8ffdc63cd20efe52430c08eb62743f07cb44341456de4cbe68c453338a4b07e8",
-  "releaseNotes": "Исправлено извлечение видео из Telegram Update, убраны значения null в сообщениях; улучшена обработка медиа."
+  "sha256": "683f432f67bdd0d8366604fb2a7a997e31567fbaff9fc41f464fa521b8c01c1f",
+  "releaseNotes": "Aviv Astra 3.19.104: единая версия проекта с интеграцией Windows Desktop, передачей файлов и обновлённой системой подключения."
 }
