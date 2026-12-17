@@ -1,7 +1,7 @@
 {
-  "versionName": "3.19.104",
+  "versionName": "3.19.105",
   "versionCode": 319104,
-  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v3.19.104/Aviv-Astra-v3.19.104.apk",
-  "sha256": "7e6674607d92d631de91e911a50832bf082ccbe502118a0d26e262daf438975d",
-  "releaseNotes": "Aviv Astra 3.19.104: единая версия проекта с интеграцией Windows Desktop, передачей файлов и обновлённой системой подключения."
+  "apkUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/v3.19.105/Aviv-Astra-v3.19.105.apk",
+  "sha256": "efc5e8164c9ac1977a3fe4bff59e1358a593ef550948bf532656ba52632d8d5b",
+  "releaseNotes": "Aviv Astra 3.19.105: единая версия проекта с интеграцией Windows Desktop, передачей файлов и обновлённой системой подключения."
 }
