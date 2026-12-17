@@ -5,7 +5,7 @@
 ## Каналы обновлений
 
 - **Android**: подписанный APK в GitHub Release с тегом `vX.Y.Z`; манифест обновлений - [latest.json](./latest.json).
-- **Windows Desktop**: установщик EXE в GitHub Release с тегом `desktop-vX.Y.Z`; отдельный манифест - [desktop/latest.json](./desktop/latest.json).
+- **Windows Desktop**: установщик EXE в GitHub Release с тегом `desktop-vX.Y.Z`; отдельный манифест находится в `desktop/latest.json`.
 
 Android и Desktop используют независимые манифесты и никогда не получают установщики друг друга.
 
