@@ -1,7 +1,7 @@
 {
-  "releaseUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/tag/desktop-v3.19.106",
-  "versionName": "3.19.106",
-  "sha256": "d9250886ba28d654d459985a307e7954cd16bec3f3c7faf66ba320b2fecbb97d",
-  "installerUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/desktop-v3.19.106/Aviv-Astra-Desktop-Setup.exe",
-  "releaseNotes": "Aviv Astra Desktop 3.19.106 для Windows 10/11 x64."
+  "installerUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/download/desktop-v3.36.107/Aviv-Astra-Desktop-Setup.exe",
+  "versionName": "3.36.107",
+  "sha256": "ae029772a2f10d145dcb4e8eaa5a4514fd4cdcaa1c37b1009aabe88842dbed84",
+  "releaseUrl": "https://github.com/maksimlevchenko329-creator/Aviv-Astra-App-Releases/releases/tag/desktop-v3.36.107",
+  "releaseNotes": "Aviv Astra Desktop 3.36.107 для Windows 10/11 x64."
 }
